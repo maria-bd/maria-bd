@@ -8,7 +8,6 @@
 
 <br />
 
-<a href="https://www.behance.net/mariaboudeheb"><img src="https://img.shields.io/badge/Portfolio-Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance" /></a>
 <a href="https://www.linkedin.com/in/maria-boudeheb/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://www.youtube.com/@CodiM3ana"><img src="https://img.shields.io/badge/YouTube-Codi%20M3ana-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube: Codi M3ana" /></a>
 
